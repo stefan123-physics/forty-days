@@ -1141,6 +1141,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   font-size: 17px;
   color: var(--ink);
 }
+.foot-house a { color: inherit; text-decoration: none; }
+.foot-house a:hover { text-decoration: underline; }
 .foot-house strong {
   font-weight: 600;
   background: var(--grad);
@@ -1185,16 +1187,10 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 .social-icons .icon:hover { color: var(--social-ink-hover); transform: translateY(-1px); }
 .social-svg { display: block; fill: currentColor; transition: opacity 0.2s ease, filter 0.2s ease; }
-.social-svg:not(.social-globe) { opacity: 0.88; }
-.social-icons .icon:hover .social-svg:not(.social-globe) { opacity: 1; filter: saturate(1.15); }
-.social-youtube { fill: #ff0000; }
-.social-facebook { fill: #1877f2; }
-.social-linkedin { fill: #0a66c2; }
-/* The four black brands follow the theme so they never vanish on dark backgrounds. */
-.social-x, .social-github, .social-medium, .social-tiktok { fill: var(--social-mono); }
-.social-tiktok .tiktok-cyan { fill: #25f4ee; }
-.social-tiktok .tiktok-magenta { fill: #fe2c55; }
-.social-instagram { fill: url(#ig-gradient); }
+.social-svg { opacity: 0.88; }
+.social-icons .icon:hover .social-svg { opacity: 1; filter: saturate(1.15); }
+/* Both black brands follow the theme so they never vanish on dark backgrounds. */
+.social-x, .social-github { fill: var(--social-mono); }
 @media (forced-colors: active) {
   .social-svg, .social-svg path { fill: currentColor !important; filter: none; opacity: 1; }
 }

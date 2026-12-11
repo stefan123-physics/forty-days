@@ -27,14 +27,17 @@ export default function Page() {
         </div>
         <p className="foot-motto">Per angusta ad augusta</p>
         <p className="foot-house">
-          Ex officina <strong>Raimonvibe</strong>
+          Ex officina{" "}
+          <a href="https://github.com/stefan123-physics" target="_blank" rel="noopener noreferrer">
+            <strong>stefan123-physics</strong>
+          </a>
         </p>
         <p className="foot-anno">
           Anno Domini <Year numeral /> · Omnia iura reservata
         </p>
         <SocialIcons />
         <p className="foot-copy">
-          © <Year /> Raimonvibe. All rights reserved.
+          © <Year /> stefan123-physics. All rights reserved.
         </p>
       </footer>
     </>
