@@ -9,11 +9,11 @@
 
 *quadraginta dies*
 
-**[◈ Enter →](https://forty-days-two.vercel.app/)**
+**[◈ Enter →](https://forty-days-mu.vercel.app/)**
 
-<a href="https://forty-days-two.vercel.app/"><img src="public/screenshot.jpg" alt="XL — forty boxes, one for each day" width="820" /></a>
+<a href="https://forty-days-mu.vercel.app/"><img src="public/screenshot.jpg" alt="XL — forty boxes, one for each day" width="820" /></a>
 
-<sub>[forty-days-two.vercel.app](https://forty-days-two.vercel.app/)</sub>
+<sub>[forty-days-mu.vercel.app](https://forty-days-mu.vercel.app/)</sub>
 
 </div>
 
