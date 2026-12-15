@@ -1190,7 +1190,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .social-svg { opacity: 0.88; }
 .social-icons .icon:hover .social-svg { opacity: 1; filter: saturate(1.15); }
 /* Both black brands follow the theme so they never vanish on dark backgrounds. */
-.social-x, .social-github { fill: var(--social-mono); }
+.social-x, .social-github, .social-linkedin { fill: var(--social-mono); }
 @media (forced-colors: active) {
   .social-svg, .social-svg path { fill: currentColor !important; filter: none; opacity: 1; }
 }
