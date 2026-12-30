@@ -1189,8 +1189,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .social-svg { display: block; fill: currentColor; transition: opacity 0.2s ease, filter 0.2s ease; }
 .social-svg { opacity: 0.88; }
 .social-icons .icon:hover .social-svg { opacity: 1; filter: saturate(1.15); }
-/* Both black brands follow the theme so they never vanish on dark backgrounds. */
-.social-x, .social-github, .social-linkedin { fill: var(--social-mono); }
+/* The globe and the black brands follow the theme so they never vanish on dark backgrounds. */
+.social-website, .social-x, .social-github, .social-linkedin { fill: var(--social-mono); }
 @media (forced-colors: active) {
   .social-svg, .social-svg path { fill: currentColor !important; filter: none; opacity: 1; }
 }
