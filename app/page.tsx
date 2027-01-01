@@ -35,6 +35,15 @@ export default function Page() {
         <p className="foot-anno">
           Anno Domini <Year numeral /> · Omnia iura reservata
         </p>
+        <p className="foot-anno">
+          <a
+            href="https://stefan.gift/sites/forty-days/privacy/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Privacy policy
+          </a>
+        </p>
         <SocialIcons />
         <p className="foot-copy">
           © <Year /> Stefan. All rights reserved.
