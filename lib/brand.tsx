@@ -20,13 +20,14 @@ export const MEL_HONEY = "linear-gradient(140deg, #f8d860 0%, #ecb622 45%, #cc8c
 const MEL_INK = "linear-gradient(160deg, #4a3008 0%, #2a1a04 100%)";
 const UMBER = "#2a1a04";
 
-const fontDir = (pkg: string) => path.join(process.cwd(), "node_modules", "@fontsource", pkg, "files");
+// Kept in the repo as .woff: ImageResponse cannot read .woff2, the only format @fontsource ships from v6.
+const fontFile = (name: string) => path.join(process.cwd(), "lib", "fonts", name);
 
 export async function loadFonts() {
   const [serif, serifItalic, mono] = await Promise.all([
-    readFile(path.join(fontDir("cormorant-garamond"), "cormorant-garamond-latin-500-normal.woff")),
-    readFile(path.join(fontDir("cormorant-garamond"), "cormorant-garamond-latin-300-italic.woff")),
-    readFile(path.join(fontDir("jetbrains-mono"), "jetbrains-mono-latin-400-normal.woff")),
+    readFile(fontFile("cormorant-garamond-latin-500-normal.woff")),
+    readFile(fontFile("cormorant-garamond-latin-300-italic.woff")),
+    readFile(fontFile("jetbrains-mono-latin-400-normal.woff")),
   ]);
   return [
     { name: "Serif", data: serif, weight: 500 as const, style: "normal" as const },
